@@ -1,5 +1,7 @@
 # Security Portfolio Demos
 
+**Language and libraries:** `Python` · `hashlib` · `cryptography` (Fernet)
+
 Two small case studies using fictional data. The snippets show the core checks, and the captures show the results from running the demos.
 
 ## Digital forensics | Evidence integrity and timeline
